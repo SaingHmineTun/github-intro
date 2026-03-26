@@ -2,4 +2,8 @@ Hello
 Hi
 မႂ်ႇသုင်ၶႃႈ
 မင်္ဂလာပါ
+<<<<<<< HEAD
 Hello from the other side!
+=======
+Sai Mao from Muse
+>>>>>>> add-taile-text
